@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Navy Blue Bakery</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+  --navy:#1B263B;
+  --navy-dark:#0F1419;
+  --steel:#415A77;
+  --light:#F8F9FA;
+  --gray:#E9ECEF;
+  --gold:#F4A261;
+  --gold-soft:#E9C46A;
+  --charcoal:#2D3748;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Open Sans',sans-serif;
+  background:var(--light);
+  color:var(--charcoal);
+  scroll-behavior:smooth;
+}
+
+/* HEADER */
+header{
+  position:fixed;
+  width:100%;
+  top:0;
+  z-index:1000;
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  transition:0.3s;
+  background:rgba(27,38,59,0.9);
+}
+header.scrolled{background:var(--navy-dark)}
+.logo{color:#fff;font-weight:bold;font-size:20px}
+nav a{
+  color:#fff;
+  margin-left:20px;
+  text-decoration:none;
+  transition:0.3s;
+}
+nav a:hover{color:var(--gold)}
+
+/* HERO */
+.hero{
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:linear-gradient(135deg,var(--navy),var(--navy-dark));
+  color:#fff;
+}
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:48px;
+}
+.hero p{margin:15px 0;font-size:18px}
+.btn{
+  padding:12px 25px;
+  border:none;
+  cursor:pointer;
+  transition:0.3s;
+}
+.btn-gold{
+  background:var(--gold);
+  color:var(--navy);
+}
+.btn-gold:hover{
+  box-shadow:0 0 15px var(--gold);
+}
+
+/* SECTION */
+section{padding:80px 40px}
+
+/* ABOUT */
+.about{
+  background:var(--navy);
+  color:#fff;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+}
+.about h2{color:var(--gold)}
+.about svg{width:100%}
+
+/* MENU */
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+.card{
+  background:linear-gradient(135deg,var(--navy),var(--steel));
+  color:#fff;
+  padding:20px;
+  border-radius:12px;
+  text-align:center;
+  transition:0.3s;
+  position:relative;
+}
+.card:hover{
+  transform:translateY(-10px);
+}
+.price{
+  position:absolute;
+  top:10px;
+  right:10px;
+  background:var(--gold);
+  color:#000;
+  padding:5px 10px;
+  border-radius:20px;
+}
+
+/* TESTIMONIAL */
+.testimonial{
+  background:var(--navy);
+  color:#fff;
+  text-align:center;
+  padding:40px;
+}
+
+/* CONTACT */
+.contact-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+}
+
+/* FOOTER */
+footer{
+  background:var(--navy-dark);
+  color:#fff;
+  text-align:center;
+  padding:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  .menu-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .about,.contact-grid{grid-template-columns:1fr}
+  .menu-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header id="header">
+  <div class="logo">Navy Bakery</div>
+  <nav>
+    <a href="#hero">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div>
+    <h1>Artisan Bakes in Navy Blue</h1>
+    <p>Handcrafted pastries with timeless elegance</p>
+    <button class="btn btn-gold">Discover Menu</button>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <div>
+    <h2>About Us</h2>
+    <p>Family bakery since 1972, specializing in European pastries. We blend tradition with premium elegance to create unforgettable flavors.</p>
+  </div>
+  <div>
+    <svg viewBox="0 0 200 200">
+      <circle cx="100" cy="100" r="80" fill="#E9C46A"/>
+    </svg>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <h2 style="text-align:center;margin-bottom:30px;">Our Menu</h2>
+  <div class="menu-grid">
+
+    <div class="card">
+      <div class="price">$4.50</div>
+      <h3>🥐 Navy Croissants</h3>
+    </div>
+
+    <div class="card">
+      <div class="price">$7.99</div>
+      <h3>🍫 Velvet Chocolate Cake</h3>
+    </div>
+
+    <div class="card">
+      <div class="price">$3.25</div>
+      <h3>🫐 Blueberry Scones</h3>
+    </div>
+
+    <div class="card">
+      <div class="price">$2.99</div>
+      <h3>💙 Navy Macarons</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- SPECIAL ORDERS -->
+<section>
+  <h2>Special Orders</h2>
+  <p>Wedding cakes, custom logo pastries & premium events.</p>
+  <form>
+    <input type="text" placeholder="Name"><br><br>
+    <input type="email" placeholder="Email"><br><br>
+    <textarea placeholder="Message"></textarea><br><br>
+    <button class="btn btn-gold">Submit</button>
+  </form>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="testimonial">
+  <p>"Absolutely stunning cakes and incredible taste!"</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-grid">
+    <div>
+      <h3>Contact</h3>
+      <p>📍 Dhaka, Bangladesh</p>
+      <p>📞 +880 123456789</p>
+      <p>🕒 7AM - 7PM</p>
+    </div>
+    <div>
+      <iframe width="100%" height="200" src="https://maps.google.com/maps?q=dhaka&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Navy Blue Bakery</p>
+</footer>
+
+<script>
+// HEADER SCROLL EFFECT
+window.addEventListener("scroll",()=>{
+  document.getElementById("header").classList.toggle("scrolled",window.scrollY>50)
+})
+
+// INTERSECTION OBSERVER ANIMATION
+const observer = new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      entry.target.style.opacity=1
+      entry.target.style.transform="translateY(0)"
+    }
+  })
+})
+
+document.querySelectorAll("section").forEach(sec=>{
+  sec.style.opacity=0
+  sec.style.transform="translateY(40px)"
+  sec.style.transition="0.6s"
+  observer.observe(sec)
+})
+</script>
+
+</body>
+</html>
